@@ -325,11 +325,11 @@ function header(name, { width, height, portraitAt, nameAt, cell, lineAt, lineSiz
   );
 }
 
-header("header", {
+header("portrait", {
   width: 1200, height: 620, portraitAt: [664, 18, 4.6, 7.5], nameAt: [48, 62], cell: [5.5, 11.5],
   lineAt: [48, 332], lineSize: 30, logAt: [48, 430], logSize: 20, logGap: 31,
 });
-header("header-phone", {
+header("portrait-phone", {
   width: 600, height: 1155, portraitAt: [44, 24, 4.7, 7.7], nameAt: [30, 640], cell: [5.1, 10.5],
   lineAt: [30, 890], lineSize: 29, logAt: [30, 980], logSize: 20, logGap: 30,
 });

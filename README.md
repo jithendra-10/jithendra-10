@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://jithendra.dev">
     <picture>
-      <source media="(max-width: 600px)" srcset="./assets/header-phone.svg">
-      <img src="./assets/header.svg" width="100%" alt="Jithendra Gudidha. I build AI that gets checked before it acts. Beside the name is a portrait made of text characters.">
+      <source media="(max-width: 600px)" srcset="./assets/portrait-phone.svg">
+      <img src="./assets/portrait.svg" width="100%" alt="Jithendra Gudidha. I build AI that gets checked before it acts. Beside the name is a portrait made of text characters.">
     </picture>
   </a>
 </p>
